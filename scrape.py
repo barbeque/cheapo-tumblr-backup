@@ -178,7 +178,7 @@ with open(posts_file_path, "w") as f:
 
 # dump them as json too, just in case
 with open('everything.json', 'w') as f:
-    s = jsonpickle.encode(all_posts, indent=2)
+    s = jsonpickle.encode(all_posts, indent=2, keys=True)
     f.write(s)
 
 print('Stats:')
